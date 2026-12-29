@@ -3,10 +3,17 @@ name: Product Catalog CI
 on:
   pull_request:
     branches: [main]
+    paths:
+      - 'src/product-catalog/**'
+      - '.github/workflows/ci.yaml'
+
   push:
     branches:
       - main
       - 'ci/**'
+    paths:
+      - 'src/product-catalog/**'
+      - '.github/workflows/ci.yaml'
 
 permissions:
   contents: read
