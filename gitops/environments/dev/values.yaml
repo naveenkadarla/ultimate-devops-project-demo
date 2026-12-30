@@ -4,6 +4,6 @@ components:
   product-catalog:
     imageOverride:
       repository: ghcr.io/naveenkadarla/product-catalog
-      tag: "9fd39a343f616fc2326ec416fb881b892e24929e"
+      tag: "1e6b3d6e091a795890b9e59b6f541e88aa1e1ccd"
       pullSecrets:
         - name: ghcr-pull
