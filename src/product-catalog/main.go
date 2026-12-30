@@ -219,8 +219,11 @@ func readProductFiles() ([]*pb.Product, error) {
 		products = append(products, res.Products...)
 	}
 
-	log.Infof("Loaded %d products", len(products))
-
+	for _, product := range products {
+		if product.Name == "Roof Binoculars" {
+			product.Name = "Naveen Mawa Binoculars"
+		}
+	}
 	return products, nil
 }
 
